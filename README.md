@@ -99,9 +99,18 @@ La fonction `afficherPokemonPrefere(nom, niveau)` affiche le Pokémon préféré
 
 Branche : `feat/js-exercice1`.
 
-## JavaScript – Exercice 2 : tableaux et objets
+## JavaScript – Exercice 2 : Manipuler des tableaux et objets
 
-`exercice2.js` stocke cinq Pokémon dans un tableau d'objets et les affiche dans la console (F12) : accès à une propriété, `forEach`, `map`, `filter` et `console.table`.
+Fichier `exercice2.js`, chargé sur `index.html` avec `<script src="exercice2.js" defer>`.
+
+Cinq Pokémon sont stockés dans un tableau d'objets (`equipePokemon`) et affichés dans la **console du navigateur** (F12 → onglet Console). Le fichier met en pratique les notions du cours :
+- les objets `{ }` et les tableaux `[ ]`,
+- l'accès aux propriétés d'un objet (`equipePokemon[0].nom`),
+- `forEach()` pour parcourir et afficher chaque Pokémon,
+- `map()` pour extraire un tableau contenant uniquement les noms,
+- `filter()` pour isoler les Pokémon de niveau supérieur ou égal à 25.
+
+Branche : `feat/js-exercice2`.
 
 ## JavaScript – Exercice 3 : manipuler la page (DOM)
 
