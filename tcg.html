@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <title>Cartes Pokémon TCG</title>
+    <link rel="stylesheet" href="styles.css?v=5">
+    <script src="tcg.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1 class="titre-site">Cartes Pokémon (PokeTCG API)</h1>
+    </header>
+
+    <form id="filtres-tcg" class="filtres">
+      <label>Nom <input type="search" id="tcg-nom" placeholder="ex : pikachu"></label>
+      <label>Type
+        <select id="tcg-type"><option value="">Tous</option></select>
+      </label>
+      <label>Rareté
+        <select id="tcg-rarete"><option value="">Toutes</option></select>
+      </label>
+      <label>HP minimum <input type="number" id="tcg-hp" min="0" step="10" placeholder="ex : 100"></label>
+      <button type="submit">Rechercher</button>
+    </form>
+
+    <p id="tcg-statut" class="statut"></p>
+    <div id="tcg-cartes" class="grille-cartes"></div>
+
+    <div class="pagination">
+      <button type="button" id="tcg-precedent" disabled>Précédent</button>
+      <span id="tcg-page"></span>
+      <button type="button" id="tcg-suivant" disabled>Suivant</button>
+    </div>
+
+    <a href="index.html" class="bouton-lien">Retour à l'accueil</a>
+  </body>
+</html>
