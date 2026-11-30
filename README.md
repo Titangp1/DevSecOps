@@ -163,7 +163,7 @@ Ce README.
 
 ## API – Exercice 5 : PokeTCG API
 
-`tcg.html` : appel GET des cartes sur `https://api.pokemontcg.io/v2/cards`, filtres par **type**, **rareté** et **HP minimum**, recherche par nom, et pagination de 20 cartes par page (bonus). Chaque carte affiche son image, son nom, ses HP et son type. L'API renvoie parfois des erreurs 502 : le script réessaie automatiquement jusqu'à 3 fois.
+`tcg.html` : appel GET des cartes sur `https://api.pokemontcg.io/v2/cards`, filtres par **type**, **rareté** et **HP minimum**, recherche par nom, et pagination de 20 cartes par page (bonus). Chaque carte affiche son image, son nom, ses HP et son type. L'API renvoie parfois des erreurs 502 : le script réessaie automatiquement jusqu'à 6 fois.
 
 ## API – Exercice 6 : The Movie Database (TMDB)
 

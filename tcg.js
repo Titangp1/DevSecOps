@@ -18,8 +18,8 @@ const numeroPage = document.querySelector("#tcg-page");
 
 let page = 1;
 
-// L'API PokeTCG renvoie parfois des erreurs 5xx : on réessaie jusqu'à 3 fois.
-async function getJSON(url, essais = 3) {
+// L'API PokeTCG renvoie souvent des erreurs 5xx (environ 1 appel sur 2) : on réessaie jusqu'à 6 fois.
+async function getJSON(url, essais = 6) {
   for (let i = 1; i <= essais; i++) {
     try {
       const reponse = await fetch(url);
@@ -32,7 +32,7 @@ async function getJSON(url, essais = 3) {
     } catch (erreur) {
       if (i === essais) throw erreur;
     }
-    await new Promise((r) => setTimeout(r, 800 * i));
+    await new Promise((r) => setTimeout(r, 400 * i));
   }
   throw new Error("L'API ne répond pas, réessaie dans un instant");
 }
