@@ -18,12 +18,13 @@ def create_app() -> Flask:
     load_dotenv()
     app = Flask(__name__, static_folder=None)
 
-    from backend.routes import auth, bank, movies, pages
+    from backend.routes import auth, bank, equipe, movies, pages
 
     app.register_blueprint(pages.bp)
     app.register_blueprint(movies.bp)
     app.register_blueprint(bank.bp)
     app.register_blueprint(auth.bp)
+    app.register_blueprint(equipe.bp)
 
     @app.errorhandler(ApiError)
     def erreur_api(erreur: ApiError):
