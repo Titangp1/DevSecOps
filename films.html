@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <title>Films (TMDB)</title>
+    <link rel="stylesheet" href="styles.css?v=5">
+    <script src="films.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1 class="titre-site">Films (The Movie Database)</h1>
+    </header>
+    <p class="statut">Cette page a besoin du backend Flask : lance <code>python -m backend.app</code> puis ouvre http://127.0.0.1:5000/films.html</p>
+
+    <form id="recherche-films" class="filtres">
+      <label>Titre <input type="search" id="films-q" required placeholder="ex : Pokémon"></label>
+      <label>Films par page
+        <select id="films-par-page">
+          <option value="10">10</option>
+          <option value="20" selected>20</option>
+          <option value="100">100</option>
+        </select>
+      </label>
+      <button type="submit">Rechercher</button>
+      <button type="button" id="btn-favoris">Mes favoris</button>
+    </form>
+
+    <p id="films-statut" class="statut"></p>
+    <div id="films-liste" class="grille-cartes"></div>
+
+    <div class="pagination">
+      <button type="button" id="films-precedent" disabled>Précédent</button>
+      <span id="films-page"></span>
+      <button type="button" id="films-suivant" disabled>Suivant</button>
+    </div>
+
+    <a href="index.html" class="bouton-lien">Retour à l'accueil</a>
+  </body>
+</html>

@@ -18,9 +18,10 @@ def create_app() -> Flask:
     load_dotenv()
     app = Flask(__name__, static_folder=None)
 
-    from backend.routes import pages
+    from backend.routes import movies, pages
 
     app.register_blueprint(pages.bp)
+    app.register_blueprint(movies.bp)
 
     @app.errorhandler(ApiError)
     def erreur_api(erreur: ApiError):
